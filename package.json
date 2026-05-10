@@ -1,0 +1,67 @@
+{
+  "name": "@phoenixaihub/scope-guard",
+  "version": "0.1.0",
+  "description": "Delegation Corruption Detector — detects when AI agents silently modify code outside their assigned scope",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "scopeguard": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "scope",
+    "delegation",
+    "corruption",
+    "detector",
+    "ast",
+    "diff",
+    "code-review",
+    "ci",
+    "github-actions",
+    "tree-sitter",
+    "vibe-coding"
+  ],
+  "author": "Phoenix Assistant <phoenixai.hub@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phoenix-assistant/scope-guard.git"
+  },
+  "homepage": "https://github.com/phoenix-assistant/scope-guard#readme",
+  "bugs": {
+    "url": "https://github.com/phoenix-assistant/scope-guard/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "web-tree-sitter": "^0.24.7",
+    "diff": "^7.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.1.0",
+    "@types/diff": "^7.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
